@@ -1,0 +1,95 @@
+@media (max-width: 1110px) {
+  .nav-links { gap: 10px; }
+  .nav-links a { font-size: .69rem; }
+  .nav-cta { display: none; }
+  .audience-grid { gap: 40px; }
+  .ecosystem { padding: 20px; }
+  .ecosystem-grid { gap: 8px; }
+  .ecosystem-node { padding-inline: 6px; }
+  .mock-chip { display: none; }
+}
+@media (max-width: 850px) {
+  :root { --gutter: 24px; }
+  .section { padding-block: 66px; }
+  .section-header { margin-bottom: 42px; }
+  .navbar { justify-content: space-between; min-height: 68px; }
+  .nav-links { display: none; position: absolute; top: 68px; left: 0; right: 0; background: white; border-bottom: 1px solid var(--border); padding: 20px 24px; box-shadow: 0 7px 18px rgba(15,23,42,.08); flex-direction: column; align-items: stretch; gap: 0; }
+  .nav-links.is-open { display: flex; }
+  .nav-links a { display: block; padding: 12px 8px; font-size: .92rem; }
+  .menu-toggle { display: grid; }
+  .hero { padding-top: 66px; }
+  .hero-previews { grid-template-columns: minmax(0,1fr) minmax(0,.8fr); gap: 14px; }
+  .mock-desktop { padding: 17px; }
+  .mock-mobile { padding: 13px; }
+  .metric-grid { grid-template-columns: 1fr; }
+  .metric { min-height: auto; }
+  .metric small { display: none; }
+  .about-grid { grid-template-columns: 1fr; gap: 32px; }
+  .audience-grid, .clinics-grid { grid-template-columns: 1fr; gap: 35px; }
+  .audience-owners > .owner-app { order: 2; }
+  .audience-owners > .audience-copy { order: 1; }
+  .clinic-app { max-width: 640px; margin: 0 auto; width: 100%; }
+  .care-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .cards-3 { gap: 18px; }
+  .feature-card { padding: 22px; }
+  .feature-card .card-icon { margin-bottom: 18px; }
+  .footer-inner { grid-template-columns: repeat(3,1fr); gap: 25px; }
+  .footer-about { grid-column: 1/-1; }
+}
+@media (max-width: 650px) {
+  :root { --gutter: 18px; }
+  h1 { font-size: clamp(2.1rem, 8vw, 2.9rem); }
+  h2 { font-size: clamp(1.75rem,7vw,2.15rem); }
+  .section { padding-block: 54px; }
+  .hero { padding-top: 55px; }
+  .hero-copy { margin-bottom: 40px; }
+  .hero-copy > p:not(.hero-affirm) { font-size: .99rem; }
+  .hero-actions { gap: 10px; }
+  .hero-actions .btn { flex: 1; min-width: 135px; }
+  .hero-actions .two-lines { min-width: 130px; }
+  .hero-affirm { font-size: .76rem; }
+  .hero-previews { grid-template-columns: 1fr; max-width: 430px; }
+  .metric-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  .metric { padding: 8px; }
+  .metric-head { flex-direction: column; font-size: .61rem; }
+  .metric strong { font-size: .7rem; }
+  .mock-desktop { padding: 14px; }
+  .mock-desktop-bottom { font-size: .63rem; }
+  .mock-mobile { padding: 18px; }
+  .cards-3 { grid-template-columns: 1fr; gap: 16px; }
+  .feature-card, .step-card { min-height: 0; }
+  .step-card { padding: 25px; }
+  .feature-card { padding: 27px; }
+  .ecosystem { padding: 24px 15px; }
+  .ecosystem-grid { grid-template-columns: 1fr; gap: 12px; }
+  .ecosystem-node { min-height: 0; padding: 20px; }
+  .ecosystem-foot { flex-direction: column; align-items: start; padding-inline: 12px; gap: 10px; }
+  .about-copy .section-desc { font-size: .92rem; }
+  .check-grid { grid-template-columns: 1fr; }
+  .clinic-app { padding: 16px; }
+  .patient-row { flex-direction: column; }
+  .clinic-tabs { font-size: .66rem; }
+  .care-grid { gap: 12px; }
+  .care-card { padding: 17px 12px; }
+  .care-card h3 { font-size: .84rem; }
+  .care-card p { font-size: .7rem; }
+  .overview-card { min-height: 0; }
+  .testimonial-card { min-height: 0; }
+  .video-frame { padding: 8px; }
+  .video-play { width: 57px; height: 57px; }
+  .video-play .icon { width: 26px; height: 26px; }
+  .video-kicker { font-size: .59rem; top: 10px; left: 10px; }
+  .video-caption { font-size: .64rem; bottom: 9px; }
+  .faq-item { padding: 19px; }
+  .faq-item summary { font-size: .88rem; }
+  .cta-card { padding: 36px 19px; }
+  .footer-inner { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 25px 18px; }
+  .footer-bottom { flex-direction: column; align-items: flex-start; }
+}
+@media (max-width: 370px) {
+  .hero-actions { flex-direction: column; }
+  .hero-actions .btn { width: 100%; }
+  .metric-grid { grid-template-columns: 1fr; }
+  .care-grid { grid-template-columns: 1fr; }
+  .brand-version { display: none; }
+}

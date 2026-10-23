@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="VetPax connects pet owners and veterinary professionals to coordinate daily care, appointments and treatment follow-up." />
+  <meta name="keywords" content="VetPax,veterinary,pet care,care continuity,appointments,treatments" />
+  <meta name="author" content="VetPax Team" />
+  <meta name="theme-color" content="#1488a6" />
+  <link rel="icon" href="/images/LOGO.png" type="image/png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="VetPax | Veterinary care continuity" />
+  <meta property="og:description" content="Care continues beyond the clinic with VetPax." />
+  <title>VetPax | Veterinary care continuity</title>
+  <link rel="stylesheet" href="/src/css/variables.css" />
+  <link rel="stylesheet" href="/src/css/global.css" />
+  <link rel="stylesheet" href="/src/css/components.css" />
+  <link rel="stylesheet" href="/src/css/sections.css" />
+  <link rel="stylesheet" href="/src/css/responsive.css" />
+  <script type="module" src="/src/js/main.js"></script>
+</head>
+<body>
+  <!-- Iconos vectoriales reutilizables: no dependen de archivos PNG faltantes de la exportación. -->
+  <svg class="sr-only" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18"/></symbol>
+    <symbol id="i-document" viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z"/><path d="M14 2v6h6M8 13h8M8 17h8"/></symbol>
+    <symbol id="i-check-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 6-6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18H6a4 4 0 1 1 1-7.9 6 6 0 0 1 11.6 1.8A3.2 3.2 0 0 1 18 18H7Z"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 22h8M12 18v4"/></symbol>
+    <symbol id="i-user-plus" viewBox="0 0 24 24"><circle cx="10" cy="7" r="4"/><path d="M3 21v-2a7 7 0 0 1 14 0v2M20 8v6M17 11h6"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v6l4 2"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M2 12h5l3-8 4 16 3-8h5"/></symbol>
+    <symbol id="i-droplet" viewBox="0 0 24 24"><path d="M12 2c-2.5 4-7 8.3-7 12a7 7 0 0 0 14 0c0-3.7-4.5-8-7-12Z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2M16 5a3 3 0 0 1 0 6M18 14a5 5 0 0 1 3 5v1"/></symbol>
+    <symbol id="i-pill" viewBox="0 0 24 24"><path d="m10 4 10 10a5 5 0 0 1-7 7L3 11a5 5 0 0 1 7-7ZM7 15l8-8"/></symbol>
+    <symbol id="i-dollar" viewBox="0 0 24 24"><path d="M12 2v20M17 6a5 5 0 0 0-9 1c0 6 9 3 9 9a5 5 0 0 1-10 1"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5 19 19M19 5 5 19"/></symbol>
+    <symbol id="i-paw" viewBox="0 0 24 24"><ellipse cx="12" cy="16" rx="5" ry="4"/><circle cx="5" cy="10" r="1.4"/><circle cx="9" cy="6" r="1.4"/><circle cx="15" cy="6" r="1.4"/><circle cx="19" cy="10" r="1.4"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m9 6 9 6-9 6V6Z"/></symbol>
+  </svg>
+  <a href="#main" class="skip-link" data-i18n="a11y.skip">Skip to content</a>
+
+  <div id="inicio" aria-hidden="true"></div>
+
+  <header class="header">
+    <div class="container navbar">
+      <a class="brand" href="#inicio" aria-label="VetPax: inicio">
+        <img
+                src="/images/LOGO.png"
+                alt="VetPax Logo"
+                class="brand-logo"
+        />
+        <span>VetPax</span>
+      </a>
+      <nav id="main-nav" class="nav-links" aria-label="Navegación principal" data-i18n-aria="a11y.nav">
+        <a href="#inicio" data-i18n="nav.home">Home</a>
+        <a href="#producto" data-i18n="nav.product">Product</a>
+        <a href="#como-funciona" data-i18n="nav.how">How it works</a>
+        <a href="#propietarios" data-i18n="nav.owners">For pet owners</a>
+        <a href="#clinicas" data-i18n="nav.clinics">For clinics</a>
+        <a href="#testimonios" data-i18n="nav.stories">Testimonials</a>
+        <a href="#preguntas" data-i18n="nav.faq">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-group" role="group" aria-label="Idioma / Language">
+          <button type="button" data-language="en" aria-pressed="true">EN</button>
+          <span aria-hidden="true">/</span>
+          <button type="button" data-language="es" aria-pressed="false">ES</button>
+        </div>
+        <a class="btn btn-small nav-cta" href="#cta" data-i18n="nav.start">Get started with VetPax</a>
+        <button class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú" data-i18n-aria="a11y.openMenu">
+          <svg class="icon"><use href="#i-menu" /></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 01 HERO -->
+    <section class="section section-soft hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-copy">
+          <span class="pill"><span class="pill-dot"></span><span data-i18n="hero.eyebrow">Veterinary Care Continuity</span></span>
+          <h1 id="hero-title" data-i18n="hero.title">Your pet's care continues beyond the clinic.</h1>
+          <p data-i18n="hero.desc">VetPax connects pet owners and veterinary professionals to coordinate appointments, treatments and daily care from one place.</p>
+          <div class="hero-actions">
+            <a class="btn two-lines" href="#propietarios"><span data-i18n="hero.owner">I'm a pet owner</span><small data-i18n="hero.ownerSubtitle">Mobile App</small></a>
+            <a class="btn btn-blue two-lines" href="#clinicas"><span data-i18n="hero.clinic">I'm a veterinary professional</span><small data-i18n="hero.clinicSubtitle">Clinic Web Platform</small></a>
+          </div>
+          <p class="hero-affirm"><span class="checkmark" aria-hidden="true">✓</span> <span data-i18n="hero.note">Continuity of care, clear information and guidance between consultations.</span></p>
+        </div>
+        <div class="hero-previews">
+          <article class="card mock-desktop" aria-label="Ejemplo de panel de cuidados" data-i18n-aria="a11y.desktop">
+            <div class="mock-topline"><strong><span class="pill-dot"></span><span data-i18n="mock.desktop">DESKTOP PATTERN: PATIENT CARE ROUTINE CARD</span></strong><span class="mock-badge">Chronic Care Sync</span></div>
+            <div class="mock-pet-row">
+              <div class="mock-pet-avatar"><svg class="icon"><use href="#i-paw" /></svg></div>
+              <div class="mock-pet-copy"><strong>Luna</strong><span class="mock-caption">12 yrs • Senior Golden</span><div class="mock-caption">Condition: Stage 2 Chronic Renal Insufficiency • Dr. Martinez</div></div>
+              <span class="mock-chip" data-i18n="mock.routine">Daily Routine →</span>
+            </div>
+            <div class="metric-grid">
+              <div class="metric"><div class="metric-head"><span>Hydration Goal</span><em>92%</em></div><strong>380 ml / 400 ml</strong></div>
+              <div class="metric"><div class="metric-head"><span>Medication Dose</span><em class="amber-text">Upcoming</em></div><strong>06:30 PM</strong><small>Benazepril (5mg tablet)</small></div>
+              <div class="metric"><div class="metric-head"><span>Weight Trend</span><em>Stable</em></div><strong>26.4 kg</strong><small>Last weighed yesterday</small></div>
+            </div>
+            <div class="mock-desktop-bottom"><span><span class="green-dot"></span><span data-i18n="mock.sync">Continuous telemetry synchronized with VetPortal</span></span><b>Clinical Details →</b></div>
+          </article>
+          <article class="card mock-mobile" aria-label="Ejemplo de aplicación móvil" data-i18n-aria="a11y.mobile">
+            <div class="mock-topline"><strong><span class="pill-dot blue-dot"></span>MOBILE COMPANION VIEW</strong><span>Mobile App</span></div>
+            <div class="mobile-welcome"><div><span class="mock-caption">Good morning,</span><strong>Sarah &amp; Luna</strong></div><span class="avatar green">SJ</span></div>
+            <div class="mobile-reminder"><div class="mock-reminder-head"><span class="mock-badge amber">Reminder</span><span>In 30 mins</span></div><strong>Give Luna her Kidney Support Diet</strong><div class="mock-fake-buttons"><span>Done ✓</span><span>Snooze</span></div></div>
+            <div class="mobile-water"><span class="mock-pet-avatar"><svg class="icon"><use href="#i-droplet" /></svg></span><div><strong>Water Refill Logged</strong><small>150ml • 9:15 AM</small></div><b>+150ml</b></div>
+            <div class="mobile-tabs"><span>Today</span><span>Plan</span><span>Vet Chat</span><span>Profile</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 VALUE PROPOSITION -->
+    <section id="beneficios" class="section" aria-labelledby="benefits-title">
+      <div class="container">
+        <div class="section-header"><h2 id="benefits-title" data-i18n="benefits.title">All your pet's care, connected.</h2><p data-i18n="benefits.desc">Designed to turn everyday care into a coordinated effort between home and the clinic.</p></div>
+        <div class="cards-3">
+          <article class="card feature-card"><span class="card-icon"><svg class="icon"><use href="#i-calendar" /></svg></span><h3 data-i18n="benefits.a.title">Continuous follow-up</h3><p data-i18n="benefits.a.desc">Keep appointments, treatments and daily care organized without losing track of recommendations.</p></article>
+          <article class="card feature-card"><span class="card-icon blue"><svg class="icon"><use href="#i-document" /></svg></span><h3 data-i18n="benefits.b.title">Accessible clinical information</h3><p data-i18n="benefits.b.desc">Find relevant medical history and follow-up information when you need it, clearly and without confusing jargon.</p></article>
+          <article class="card feature-card"><span class="card-icon"><svg class="icon"><use href="#i-check-circle" /></svg></span><h3 data-i18n="benefits.c.title">Connected owners and vets</h3><p data-i18n="benefits.c.desc">Help ensure professional guidance is followed beyond the consultation to support your pet's well-being.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 ABOUT -->
+    <section id="producto" class="section section-soft" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-copy"><p class="section-eyebrow" data-i18n="about.eyebrow">ABOUT THE PLATFORM</p><h2 id="about-title" data-i18n="about.title">What is VetPax?</h2><p class="section-desc" data-i18n="about.p1">VetPax is a veterinary care platform that supports pets before, during and after each appointment.</p><p class="section-desc" data-i18n="about.p2">It connects the owner's experience with tools used by veterinary professionals to keep care organized and continuous, so no treatment or instruction is forgotten.</p><div class="protocol"><span class="avatar green">✓</span><strong data-i18n="about.protocol">Standardized protocols under the VetPax Design System v1.0</strong></div></div>
+        <div class="card ecosystem"><h3 data-i18n="about.ecosystem">Integrated Care Continuity Ecosystem</h3><div class="ecosystem-grid"><div class="ecosystem-node"><span class="card-icon"><svg class="icon"><use href="#i-phone" /></svg></span><strong data-i18n="about.owner">Pet Owner</strong><p data-i18n="about.ownerDesc">Mobile companion app for daily tracking</p></div><div class="ecosystem-node cloud-node"><span class="card-icon"><svg class="icon"><use href="#i-cloud" /></svg></span><strong>VetPax Cloud</strong><p data-i18n="about.cloudDesc">Secure real-time synchronization</p></div><div class="ecosystem-node"><span class="card-icon blue"><svg class="icon"><use href="#i-monitor" /></svg></span><strong data-i18n="about.clinic">Veterinary Clinic</strong><p data-i18n="about.clinicDesc">VetPortal web app for professionals</p></div></div><div class="ecosystem-foot"><span><i class="bullet"></i><span data-i18n="about.pill1">Prescribed medical instructions</span></span><span><i class="bullet blue"></i><span data-i18n="about.pill2">At-home adherence records</span></span></div></div>
+      </div>
+    </section>
+
+    <!-- 04 STEPS -->
+    <section id="como-funciona" class="section" aria-labelledby="how-title"><div class="container"><div class="section-header"><h2 id="how-title" data-i18n="steps.title">Daily care can be simpler.</h2><p data-i18n="steps.desc">Three essential steps to build an easy health routine.</p></div><div class="cards-3 steps-grid"><article class="step-card"><div class="step-top"><span class="icon-btn"><svg class="icon"><use href="#i-user-plus" /></svg></span><span class="step-number">01</span></div><h3 data-i18n="steps.a.title">1. Register your pet</h3><p data-i18n="steps.a.desc">Keep essential information together: age, breed, chronic conditions and a unified profile.</p></article><article class="step-card"><div class="step-top"><span class="icon-btn"><svg class="icon"><use href="#i-clock" /></svg></span><span class="step-number">02</span></div><h3 data-i18n="steps.b.title">2. Coordinate their care</h3><p data-i18n="steps.b.desc">Review appointments, medication, diet and recommendations from your veterinary team.</p></article><article class="step-card"><div class="step-top"><span class="icon-btn"><svg class="icon"><use href="#i-activity" /></svg></span><span class="step-number">03</span></div><h3 data-i18n="steps.c.title">3. Keep track of progress</h3><p data-i18n="steps.c.desc">Access records and safely follow your veterinarian's guidance with clear feedback.</p></article></div></div></section>
+
+    <!-- 05 OWNERS -->
+    <section id="propietarios" class="section section-soft" aria-labelledby="owners-title"><div class="container audience-grid audience-owners">
+      <div class="card owner-app"><div class="mock-topline"><strong>VETPAX APP</strong><span data-i18n="owners.sync">Synced today</span></div><div class="app-profile"><span class="avatar green">SJ</span><div><strong>Sarah Jenkins</strong><small data-i18n="owners.caring">Caring for Luna (Golden Retriever)</small></div></div><div class="app-prescription"><div class="mock-reminder-head"><span class="mock-badge green" data-i18n="owners.prescribed">Prescribed plan</span><span>08:00 AM</span></div><strong>Benazepril 5mg (1 comprimido)</strong><small data-i18n="owners.medDesc">To be given with moist renal food.</small><span class="mock-app-button" data-i18n="owners.confirm">Confirm dose</span></div><div class="app-stats"><div><small data-i18n="owners.water">Water logged</small><strong>380 ml consumidos</strong></div><div><small data-i18n="owners.next">Next appointment</small><strong data-i18n="owners.thursday">Thursday, 11:30</strong></div></div></div>
+      <div class="audience-copy"><p class="section-eyebrow" data-i18n="owners.eyebrow">FOR FAMILIES AND CAREGIVERS</p><h2 id="owners-title" data-i18n="owners.title">VetPax for pet owners</h2><p class="section-desc" data-i18n="owners.desc">All your pets' care organized in one place.</p><div class="check-grid"><div class="check-feature"><svg class="icon"><use href="#i-check-circle" /></svg><div><strong data-i18n="owners.f1">Pets and complete profiles</strong><p data-i18n="owners.f1d">Identification details and chronic conditions.</p></div></div><div class="check-feature"><svg class="icon"><use href="#i-check-circle" /></svg><div><strong data-i18n="owners.f2">Upcoming appointments</strong><p data-i18n="owners.f2d">Regular checkups and automatic reminders.</p></div></div><div class="check-feature"><svg class="icon"><use href="#i-check-circle" /></svg><div><strong data-i18n="owners.f3">Daily care</strong><p data-i18n="owners.f3d">Walk routines, water intake and clinical signs.</p></div></div><div class="check-feature"><svg class="icon"><use href="#i-check-circle" /></svg><div><strong data-i18n="owners.f4">Medication and nutrition</strong><p data-i18n="owners.f4d">Track prescribed doses and specific therapeutic diets.</p></div></div></div><a class="btn" href="#cta" data-app-link="owner" data-i18n="owners.button">Explore the pet owner app</a></div>
+    </div></section>
+
+    <!-- 06 CLINICS -->
+    <section id="clinicas" class="section" aria-labelledby="clinics-title"><div class="container audience-grid clinics-grid"><div class="audience-copy"><p class="section-eyebrow blue" data-i18n="clinics.eyebrow">FOR VETS AND CLINICS</p><h2 id="clinics-title" data-i18n="clinics.title">VetPax for veterinary professionals</h2><p class="section-desc" data-i18n="clinics.desc">Organize patients' clinical follow-up and stay informed about their ongoing care.</p><div class="clinic-benefits"><div class="clinic-benefit"><span class="card-icon blue"><svg class="icon"><use href="#i-users" /></svg></span><div><strong data-i18n="clinics.f1">Coordinated patients and calendar</strong><p data-i18n="clinics.f1d">Manage appointments without overloading personal channels or duplicating notes.</p></div></div><div class="clinic-benefit"><span class="card-icon blue"><svg class="icon"><use href="#i-document" /></svg></span><div><strong data-i18n="clinics.f2">Clinical records and visit notes</strong><p data-i18n="clinics.f2d">Keep prescribed medication and nutrition plans in sync with the pet owner.</p></div></div></div><a class="btn btn-blue" href="#cta" data-app-link="clinic" data-i18n="clinics.button">Explore VetPax for clinics</a></div>
+      <div class="card clinic-app"><div class="mock-topline"><strong><span class="pill-dot blue-dot"></span>VETPAX VETPORTAL (WEB APP)</strong><span>Eastside Animal Clinic</span></div><div class="clinic-tabs"><span data-i18n="clinics.tab1">Active patients</span><span data-i18n="clinics.tab2">Today's calendar</span><span data-i18n="clinics.tab3">Treatments</span></div><div class="patient-card"><div class="patient-row"><div><strong>Luna (Canino - Golden Retriever)</strong><small>Tutor: Sarah Jenkins • ID #VPX-9824</small></div><span class="mock-badge green" data-i18n="clinics.status1">94% adherence</span></div><div class="patient-note" data-i18n="clinics.note1">Latest instructions: Benazepril adjusted to 5 mg every 24h + moist renal diet. No issues reported.</div></div><div class="patient-card"><div class="patient-row"><div><strong>Milo (Felino - Europeo)</strong><small>Tutor: Carlos R. • ID #VPX-9830</small></div><span class="mock-badge amber" data-i18n="clinics.status2">Checkup due</span></div><div class="patient-note" data-i18n="clinics.note2">Next review: Blood glucose check scheduled for tomorrow at 10:00 AM.</div></div></div>
+    </div></section>
+
+    <!-- 07 PRODUCT FEATURES -->
+    <section class="section section-soft" aria-labelledby="overview-title"><div class="container"><div class="section-header"><h2 id="overview-title" data-i18n="overview.title">One ecosystem for every stage of care.</h2><p data-i18n="overview.desc">Tools built with clinical rigor to unify records and everyday follow-up.</p></div><div class="cards-3 overview-grid">
+      <article class="card overview-card"><span class="card-icon"><svg class="icon"><use href="#i-paw" /></svg></span><h3 data-i18n="overview.a.title">Pet profiles</h3><p data-i18n="overview.a.desc">Biographical details, species, breed and chronic conditions organized with clinical clarity.</p></article>
+      <article class="card overview-card"><span class="card-icon blue"><svg class="icon"><use href="#i-calendar" /></svg></span><h3 data-i18n="overview.b.title">Veterinary calendar</h3><p data-i18n="overview.b.desc">A coordinated schedule for consultations, tests and reviews without overlaps.</p></article>
+      <article class="card overview-card"><span class="card-icon"><svg class="icon"><use href="#i-document" /></svg></span><h3 data-i18n="overview.c.title">Medical history</h3><p data-i18n="overview.c.desc">Accessible records of diagnoses, lab reports and the patient's medical progress.</p></article>
+      <article class="card overview-card"><span class="card-icon amber"><svg class="icon"><use href="#i-pill" /></svg></span><h3 data-i18n="overview.d.title">Medication follow-up</h3><p data-i18n="overview.d.desc">Track prescriptions, exact doses, alerts and schedules set by the professional.</p></article>
+      <article class="card overview-card"><span class="card-icon green"><svg class="icon"><use href="#i-dollar" /></svg></span><h3 data-i18n="overview.e.title">Nutrition plan</h3><p data-i18n="overview.e.desc">Clinical diets, hydration and nutritional support suited to conditions or senior life stages.</p></article>
+      <article class="card overview-card"><span class="card-icon"><svg class="icon"><use href="#i-activity" /></svg></span><h3 data-i18n="overview.f.title">Veterinary follow-up</h3><p data-i18n="overview.f.desc">Regular monitoring and coordination between visits to identify unexpected changes.</p></article>
+    </div></div></section>
+
+    <!-- 08 CONTINUITY -->
+    <section class="section section-mint" aria-labelledby="continuity-title"><div class="container"><div class="section-header"><h2 id="continuity-title" data-i18n="care.title">The appointment ends. Care continues.</h2><p data-i18n="care.desc">Veterinary instructions are part of everyday life. VetPax keeps them visible, organized and easy to follow between visits.</p></div><div class="care-grid"><article class="card care-card"><span class="care-number">1</span><h3 data-i18n="care.a.title">Vet appointment</h3><p data-i18n="care.a.desc">In-person assessment and diagnosis by a specialist.</p></article><article class="card care-card"><span class="care-number">2</span><h3 data-i18n="care.b.title">Care plan</h3><p data-i18n="care.b.desc">Prescribed medication, schedules, diets and instructions.</p></article><article class="card care-card"><span class="care-number">3</span><h3 data-i18n="care.c.title">At-home follow-up</h3><p data-i18n="care.c.desc">Simple adherence and symptom logging in the mobile app.</p></article><article class="card care-card"><span class="care-number">4</span><h3 data-i18n="care.d.title">Next checkup</h3><p data-i18n="care.d.desc">Clinical review informed by real, comparable data.</p></article></div></div></section>
+
+    <!-- 09 TESTIMONIALS: personas y citas del mockup son ejemplos no verificados -->
+    <section id="testimonios" class="section" aria-labelledby="testimonials-title"><div class="container"><div class="section-header"><p class="section-eyebrow" data-i18n="testimonials.eyebrow">ILLUSTRATIVE EXPERIENCES</p><h2 id="testimonials-title" data-i18n="testimonials.title">People caring with VetPax</h2><p data-i18n="testimonials.desc">Examples of how owners and vets could collaborate on preventive and ongoing care.</p></div><div class="cards-3 testimonial-grid"><figure class="card testimonial-card"><blockquote data-i18n="testimonials.q1">“Having medication times and the renal diet in sync with the clinic would provide great peace of mind every day.”</blockquote><figcaption><span class="avatar">MR</span><span><strong>Marta Rodríguez</strong><small data-i18n="testimonials.role1">Pet owner</small></span></figcaption></figure><figure class="card testimonial-card"><blockquote data-i18n="testimonials.q2">“VetPax would help us see whether a patient is following the care plan before their next appointment.”</blockquote><figcaption><span class="avatar blue">DM</span><span><strong>Dr. Daniel Martínez</strong><small data-i18n="testimonials.role2">Veterinary professional (Internal Medicine)</small></span></figcaption></figure><figure class="card testimonial-card"><blockquote data-i18n="testimonials.q3">“Tracking weight and daily care could make every checkup faster and more precise.”</blockquote><figcaption><span class="avatar green">SJ</span><span><strong>Sarah Jenkins</strong><small data-i18n="testimonials.role3">Senior pet owner</small></span></figcaption></figure></div><p class="sample-note" data-i18n="testimonials.note">Illustrative testimonials from the mockup. Replace with verified, authorized interviews before publishing.</p></div></section>
+
+    <!-- 10 VIDEO: no se inventa una URL de YouTube -->
+    <section id="video" class="section section-soft" aria-labelledby="video-title"><div class="container"><div class="section-header"><h2 id="video-title" data-i18n="video.title">See VetPax in action</h2><p data-i18n="video.desc">See how owners and professionals can stay connected throughout a pet's care.</p></div><div class="video-frame"><div id="video-slot" class="video-placeholder" role="img" aria-label="Video de demostración aún no disponible" data-i18n-aria="a11y.video"><span class="video-kicker"><i class="bullet"></i><span data-i18n="video.kicker">PRODUCT DEMONSTRATION</span></span><span class="video-play" aria-hidden="true"><svg class="icon"><use href="#i-play" /></svg></span><span class="video-caption" data-i18n="video.caption">The About-the-Product video will appear here when you add its link.</span></div></div><p class="video-bottom"><span data-i18n="video.pending">Video pending publication</span> <svg class="icon"><use href="#i-arrow-right" /></svg></p></div></section>
+
+    <!-- 11 FAQ -->
+    <section id="preguntas" class="section" aria-labelledby="faq-title"><div class="container"><div class="section-header"><h2 id="faq-title" data-i18n="faq.title">Frequently asked questions</h2><p data-i18n="faq.desc">Clear answers about the platform, everyday use and coordination with clinics.</p></div><div class="faq-list">
+      <details class="faq-item"><summary><span data-i18n="faq.q1">What is VetPax?</span><span class="faq-chevron"><svg class="icon"><use href="#i-chevron-down" /></svg></span></summary><p data-i18n="faq.a1">It is a platform connecting pet owners and veterinary professionals to organize information, appointments, care instructions and daily follow-up.</p></details>
+      <details class="faq-item" open><summary><span data-i18n="faq.q2">Does VetPax replace veterinary care?</span><span class="faq-chevron"><svg class="icon"><use href="#i-chevron-down" /></svg></span></summary><p data-i18n="faq.a2">No. VetPax supports follow-up and adherence to prescribed treatments, but never replaces an in-person clinical assessment, professional judgment or diagnosis by a licensed veterinarian.</p></details>
+      <details class="faq-item"><summary><span data-i18n="faq.q3">Can I register more than one pet?</span><span class="faq-chevron"><svg class="icon"><use href="#i-chevron-down" /></svg></span></summary><p data-i18n="faq.a3">The proposed design supports individual profiles for multiple pets belonging to one owner.</p></details>
+      <details class="faq-item"><summary><span data-i18n="faq.q4">How does the owner app connect to a clinic?</span><span class="faq-chevron"><svg class="icon"><use href="#i-chevron-down" /></svg></span></summary><p data-i18n="faq.a4">Through shared information with appropriate authorization, so clinical instructions and at-home records can stay coordinated.</p></details>
+      <details class="faq-item"><summary><span data-i18n="faq.q5">Where do I find appointments and daily care?</span><span class="faq-chevron"><svg class="icon"><use href="#i-chevron-down" /></svg></span></summary><p data-i18n="faq.a5">In the owner's app calendar, history and daily care sections, depending on the features available in the implemented version.</p></details>
+    </div></div></section>
+
+    <!-- 12 FINAL CTA -->
+    <section id="cta" class="section section-soft" aria-labelledby="cta-title"><div class="container"><div class="card cta-card"><span class="pill" data-i18n="cta.eyebrow">Start today</span><h2 id="cta-title" data-i18n="cta.title">Make every moment of care count.</h2><p data-i18n="cta.desc">Keep your pets' care organized and connected with VetPax.</p><div class="hero-actions"><a class="btn" href="#propietarios" data-app-link="owner" data-i18n="cta.owner">Get started as a pet owner</a><a class="btn btn-blue" href="#clinicas" data-app-link="clinic" data-i18n="cta.clinic">VetPax for clinics</a></div></div></div></section>
+  </main>
+
+  <footer class="footer"><div class="container"><div class="footer-inner"><div class="footer-about"><a class="brand" href="#inicio"><span class="brand-mark"><svg class="icon"><use href="#i-paw" /></svg></span><span>VetPax</span></a><p data-i18n="footer.about">Continuity-of-care platform for pets and veterinary teams, built with clinical rigor and animal welfare in mind.</p><small class="mini-label">VetPax Foundation Design System v1.0</small></div><div class="footer-col"><h3 data-i18n="footer.product">PRODUCT</h3><a href="#propietarios" data-i18n="footer.owners">For pet owners</a><a href="#clinicas" data-i18n="footer.clinics">For clinics</a><a href="#como-funciona" data-i18n="footer.how">How it works</a></div><div class="footer-col"><h3 data-i18n="footer.resources">RESOURCES</h3><a href="#preguntas" data-i18n="footer.faq">Frequently asked questions</a><a href="mailto:" data-i18n="footer.contact" data-placeholder-email="true">Contact (set your email)</a></div><div class="footer-col"><h3 data-i18n="footer.legal">LEGAL</h3><a href="/legal/terms.html" data-i18n="footer.terms">Terms and conditions</a><a href="/legal/privacy.html" data-i18n="footer.privacy">Privacy policy</a></div></div><div class="footer-bottom"><p>© 2026 VetPax. <span data-i18n="footer.rights">All rights reserved.</span></p><div class="lang-group" role="group" aria-label="Idioma / Language"><button type="button" data-language="es" aria-pressed="false">Español</button><span aria-hidden="true">|</span><button type="button" data-language="en" aria-pressed="true">English</button></div></div></div></footer>
+</body>
+</html>
